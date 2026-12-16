@@ -287,12 +287,13 @@ seedInbox();processScheduledReplies();setInterval(()=>{const before=(db.schedule
    '</header>',
    '<div class="owner-layout">',
     '<aside class="admin-sidebar owner-sidebar"><div class="eyebrow">Zarządzanie hotelem</div><nav>',
-     ownerItems.map(([id,label])=>'<button class="admin-tab '+(id==='overview'?'active':'')+'" onclick="switchAdmin(\\''+id+'\\')">'+label+' <span>›</span></button>').join(''),
+     ownerItems.map(([id,label])=>'<button type="button" class="admin-tab '+(id==='overview'?'active':'')+'" data-owner-tab="'+id+'">'+label+' <span>›</span></button>').join(''),
     '</nav><div class="owner-sidebar-bottom"><strong>Hôtel Miaou Chérie</strong>7. dzielnica · Paryż<br>Twoje miejsce, Twój hotel.</div></aside>',
     '<main class="owner-main"><div class="owner-page-heading"><div><div class="eyebrow">Strefa właścicielki</div><h1>Witaj w swoim hotelu.</h1><p>Recepcja, goście, zespół i butik — wszystko pod Twoją opieką.</p></div><div class="owner-heading-note">HÔTEL · SPA · BEAUTÉ<br>PARIS, FRANCE</div></div><section class="admin-content" id="adminContent"></section></main>',
    '</div>',
   ].join('');
   document.body.insertBefore(root,document.body.firstChild);
+  root.querySelectorAll('[data-owner-tab]').forEach(el=>el.addEventListener('click',()=>switchAdmin(el.dataset.ownerTab)));
   const returnBtn=document.createElement('button');
   returnBtn.id='ownerReturn';
   returnBtn.className='owner-return';
