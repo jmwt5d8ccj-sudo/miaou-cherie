@@ -20,6 +20,92 @@
 @media(max-width:650px){.shell{width:calc(100% - 32px)}.topline{font-size:8px;letter-spacing:.1em}.nav{height:70px}.brand-name{font-size:23px}.brand-sub{font-size:7px}.nav-links{top:70px}.nav-actions{gap:7px}.nav-actions .nav-label{display:none}.hero{padding-top:15px}.hero-grid{grid-template-columns:1fr}.hero-copy{padding:47px 27px}.hero-copy h1{font-size:65px}.hero-photo{min-height:340px}.hero-note{font-size:8px}.booking-bar{padding:20px;grid-template-columns:1fr 1fr;gap:15px}.section{padding:70px 0}.section-head{display:block}.section-head p{margin-top:16px}.intro-grid{grid-template-columns:1fr;gap:35px}.intro-image{padding:0 28px 28px 0}.intro-image img{height:390px}.stats{gap:8px}.stat strong{font-size:27px}.stat span{font-size:8px}.room-grid{grid-template-columns:1fr}.room-image{height:270px}.experience-grid{grid-template-columns:1fr}.experience-card{min-height:350px}.beauty-top{grid-template-columns:1fr;gap:15px}.shop-tools{align-items:stretch}.shop-tools input{flex:1;min-width:100px}.category-pills{margin:0;width:100%}.product-grid{grid-template-columns:1fr 1fr;gap:10px}.product-visual{height:190px}.product-info{padding:13px}.product-info h3{font-size:19px}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:180px 180px 180px}.gallery .g1{grid-row:span 2}.gallery .g4{grid-column:span 2}.review-row{grid-template-columns:1fr;gap:30px}.review-feature{border-right:0;border-bottom:1px solid #cfc7bc;padding:0 0 25px}.review-list{grid-template-columns:1fr}.faq-grid{grid-template-columns:1fr;gap:30px}.faq-grid h2{font-size:48px}.contact-grid{grid-template-columns:1fr;gap:35px}.contact h2{font-size:48px}.contact-form{padding:22px;grid-template-columns:1fr}.contact-form .full{grid-column:auto}.contact-details{gap:18px}.footer-top{grid-template-columns:1fr 1fr;gap:30px 20px}.footer-top>div:first-child{grid-column:1/-1}.footer-bottom{display:block;line-height:2}.modal-backdrop{padding:8px}.modal-head{padding:20px}.modal-body{padding:20px}.form-grid{grid-template-columns:1fr}.form-grid .full{grid-column:auto}.admin-layout{grid-template-columns:1fr}.admin-sidebar{display:flex;overflow:auto;padding:8px;gap:5px}.admin-sidebar .eyebrow{display:none}.admin-tab{white-space:nowrap;width:auto;padding:9px 11px}.admin-content{padding:15px}.metric-grid{grid-template-columns:1fr 1fr}.calendar-event{grid-template-columns:1fr auto}.calendar-event time{grid-column:1/-1}.admin-title{align-items:flex-start;flex-direction:column}.calendar-tools{flex-wrap:wrap}.cart-line{grid-template-columns:1fr auto}.cart-line .cart-price{grid-column:1/-1}.mobile-admin-trigger{display:block}}
 
 .inbox-layout{display:grid;grid-template-columns:minmax(210px,.72fr) minmax(0,1.6fr);gap:14px;min-height:500px}.inbox-list,.inbox-chat{background:#fff;border:1px solid #e4ded4;min-width:0}.inbox-person{display:block;width:100%;position:relative;text-align:left;background:#fff;border:0;border-bottom:1px solid #eee9e1;padding:14px 15px;color:var(--ink)}.inbox-person.selected{background:#f2eee7}.inbox-person-top{display:flex;justify-content:space-between;gap:8px}.inbox-person-top strong{font:400 18px var(--serif)}.inbox-person-top small,.inbox-tag,.inbox-preview{display:block;color:var(--muted);font-size:9px}.inbox-tag{margin:4px 0;text-transform:uppercase;letter-spacing:.08em}.inbox-preview{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.unread-dot{position:absolute;right:13px;bottom:15px;width:7px;height:7px;border-radius:50%;background:#a18a69}.chat-head{padding:16px;border-bottom:1px solid #eee9e1;display:flex;justify-content:space-between;gap:10px;align-items:center}.chat-head strong,.chat-head small{display:block}.chat-head strong{font:400 21px var(--serif)}.chat-head small{font-size:9px;color:var(--muted)}.client-profile{padding:12px 16px;background:#f7f5f0;border-bottom:1px solid #eee9e1;font-size:10px}.client-profile p{margin:4px 0 0;color:var(--muted)}.chat-messages{padding:16px;display:flex;flex-direction:column;gap:12px;max-height:300px;overflow:auto}.chat-message{max-width:84%;background:#f2eee7;padding:11px 13px;align-self:flex-start}.chat-message.staff{background:#282521;color:#fff;align-self:flex-end}.chat-message p{margin:0 0 7px;font-size:11px;white-space:pre-wrap}.chat-message small{font-size:8px;opacity:.7}.chat-compose{border-top:1px solid #eee9e1;padding:14px}.chat-compose textarea{width:100%;min-height:82px;resize:vertical;border:1px solid #ded8ce;padding:10px;background:#fff;outline:none;font-size:11px}.chat-compose>div{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:8px}.chat-compose span{font-size:9px;color:var(--muted)}@media(max-width:720px){.inbox-layout{grid-template-columns:1fr}.inbox-list{max-height:220px;overflow:auto}.chat-head{align-items:flex-start;flex-direction:column}}
+
+/* Owner-first experience */
+body.owner-mode{overflow:hidden;background:#f3f0e9}
+body.owner-mode>.topline,body.owner-mode>.header,body.owner-mode>main,body.owner-mode>.footer{display:none!important}
+#ownerApp[hidden]{display:none!important}
+#ownerApp{display:flex;flex-direction:column;min-height:100vh;background:#f3f0e9;color:#24211e}
+.owner-topbar{height:78px;flex:0 0 78px;background:#fbfaf7;border-bottom:1px solid #dfd8ce;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(18px,3vw,42px);gap:20px;position:relative;z-index:5}
+.owner-brand{display:flex;align-items:center;gap:14px;min-width:0}
+.owner-monogram{width:42px;height:42px;display:grid;place-items:center;border:1px solid #b7a58d;color:#71604d;font:400 21px var(--serif);letter-spacing:.04em}
+.owner-brand strong{display:block;font:400 21px/1.1 var(--serif);letter-spacing:.1em}
+.owner-brand small{display:block;margin-top:5px;color:#81776b;font-size:8px;letter-spacing:.2em;text-transform:uppercase}
+.owner-top-actions{display:flex;align-items:center;gap:18px}
+.owner-current-date{text-align:right;color:#81776b;font-size:10px;text-transform:capitalize}
+.owner-current-date strong{display:block;color:#2a2723;font-size:11px;font-weight:600}
+.owner-preview{border:1px solid #bfb4a5;background:transparent;padding:11px 15px;color:#4b443b;font-size:9px;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+.owner-preview:hover{background:#24221f;color:white;border-color:#24221f}
+.owner-layout{display:grid;grid-template-columns:238px minmax(0,1fr);flex:1;min-height:0}
+.owner-sidebar{display:flex;flex-direction:column;min-height:calc(100vh - 78px);background:#25231f;color:#f5f0e7;padding:26px 15px 20px}
+.owner-sidebar .eyebrow{padding:0 12px 15px;color:#b5a48d}
+.owner-sidebar .admin-tab{width:100%;display:flex;justify-content:space-between;align-items:center;text-align:left;background:transparent;border:0;border-left:2px solid transparent;color:#d9d3ca;padding:13px 12px;font-size:11px;margin:2px 0;transition:.18s}
+.owner-sidebar .admin-tab:hover,.owner-sidebar .admin-tab.active{background:#3a3630;border-left-color:#c6ad8c;color:#fff}
+.owner-sidebar-bottom{margin-top:auto;border-top:1px solid #49433b;padding:18px 12px 0;color:#bcb2a5;font-size:9px;line-height:1.7}
+.owner-sidebar-bottom strong{display:block;color:#f4eee5;font:400 18px var(--serif);margin-bottom:3px}
+.owner-main{min-width:0;min-height:0;overflow:auto;padding:clamp(22px,3.2vw,46px) clamp(18px,4vw,58px) 55px}
+.owner-page-heading{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:32px;padding-bottom:24px;border-bottom:1px solid #ded7cc}
+.owner-page-heading h1{font:400 clamp(34px,4vw,49px)/1 var(--serif);margin:7px 0 8px;letter-spacing:-.02em}
+.owner-page-heading p{margin:0;color:#777067;font-size:12px}
+.owner-heading-note{font-size:9px;letter-spacing:.13em;text-transform:uppercase;color:#807466;text-align:right}
+.owner-main .admin-content{padding:0;background:transparent;min-width:0}
+.owner-main .admin-title{margin-bottom:20px}
+.owner-main .admin-title h3{font-size:32px}
+.owner-main .metric-grid{gap:14px}
+.owner-main .metric{padding:19px 18px;background:#fff;border:1px solid #e4ded4;min-height:115px}
+.owner-main .metric strong{font-size:34px}
+.owner-main .metric small{display:block;margin-top:5px;color:#938a7e;font-size:9px}
+.owner-overview-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px;align-items:stretch}
+.owner-panel{min-width:0}
+.owner-panel-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
+.owner-panel-head h4,.owner-quick-actions h4{font:400 25px var(--serif);margin:5px 0 0}
+.owner-list-row{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid #eee9e1;min-width:0}
+.owner-date-tile{width:43px;min-width:43px;height:47px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#f1ede6;color:#766958}
+.owner-date-tile strong{font:400 20px var(--serif);line-height:1}
+.owner-date-tile span{font-size:8px;text-transform:uppercase}
+.owner-row-copy{min-width:0;flex:1}
+.owner-row-copy strong{display:block;font:400 17px var(--serif);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.owner-row-copy small{display:block;color:#847c71;font-size:9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.owner-message-row{display:flex;width:100%;align-items:center;gap:11px;text-align:left;background:transparent;border:0;border-top:1px solid #eee9e1;padding:12px 0}
+.owner-message-row:hover .owner-row-copy strong{color:#8b7458}
+.owner-avatar{width:36px;height:36px;flex:0 0 36px;display:grid;place-items:center;border-radius:50%;background:#eee8df;color:#766958;font:400 14px var(--serif)}
+.owner-message-row .owner-row-copy small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.owner-unread{width:7px;height:7px;flex:0 0 7px;border-radius:50%;background:#a78a66}
+.owner-empty{display:flex;flex-direction:column;gap:5px;padding:25px 10px;text-align:center;color:#8a8176;font-size:10px}
+.owner-empty strong{font:400 20px var(--serif);color:#4b453d}
+.owner-quick-actions{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:15px}
+.owner-quick-actions p{margin:5px 0 0;color:#867e72;font-size:10px}
+.owner-actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.owner-data-note{margin-top:15px}
+.owner-return{position:fixed;left:18px;bottom:18px;z-index:70;display:none;border:0;background:#25231f;color:#fff;padding:13px 17px;box-shadow:0 8px 30px #0002;font-size:10px;letter-spacing:.08em}
+body:not(.owner-mode) .owner-return{display:block}
+#modalBackdrop{z-index:1000}
+@media(max-width:850px){
+ .owner-layout{grid-template-columns:1fr}
+ .owner-sidebar{min-height:0;display:block;padding:9px 12px}
+ .owner-sidebar .eyebrow{display:none}
+ .owner-sidebar nav{display:flex;gap:4px;overflow-x:auto}
+ .owner-sidebar .admin-tab{white-space:nowrap;width:auto;padding:10px 12px}
+ .owner-sidebar-bottom{display:none}
+ .owner-main{padding:22px 18px 40px}
+}
+@media(max-width:620px){
+ .owner-topbar{height:auto;min-height:72px;flex-basis:auto;padding:12px 15px}
+ .owner-brand strong{font-size:17px}
+ .owner-brand small{font-size:7px;letter-spacing:.12em}
+ .owner-monogram{width:36px;height:36px;font-size:18px}
+ .owner-current-date{display:none}
+ .owner-preview{padding:9px 10px;font-size:8px}
+ .owner-page-heading{align-items:flex-start;flex-direction:column;margin-bottom:22px}
+ .owner-heading-note{text-align:left}
+ .owner-overview-grid{grid-template-columns:1fr}
+ .owner-main .metric-grid{grid-template-columns:1fr 1fr}
+ .owner-main .metric{padding:14px;min-height:100px}
+ .owner-main .metric strong{font-size:29px}
+ .owner-quick-actions{align-items:flex-start;flex-direction:column}
+ .owner-actions{justify-content:flex-start}
+}
+
 </style>
 </head>
 <body>
@@ -94,7 +180,32 @@ function renderFaq(){document.querySelectorAll('.faq-question').forEach(b=>b.onc
 function openAdmin(tab='overview'){currentAdminTab=tab;openModal('Panel administratora',`<div class="admin-layout"><aside class="admin-sidebar"><div class="eyebrow">Zarządzanie</div>${[['overview','Podsumowanie'],['inbox','Wiadomości'],['bookings','Rezerwacje'],['rooms','Pokoje'],['products','Kosmetyki'],['orders','Zamówienia'],['reviews','Opinie'],['staff','Personel'],['services','Usługi'],['settings','Ustawienia']].map(([id,label])=>`<button class="admin-tab ${id===currentAdminTab?'active':''}" onclick="switchAdmin('${id}')">${label} <span>›</span></button>`).join('')}</aside><section class="admin-content" id="adminContent"></section></div>`,true,'Strefa prywatna · tryb demonstracyjny');renderAdmin()}
 function switchAdmin(tab){currentAdminTab=tab;renderAdmin();document.querySelectorAll('.admin-tab').forEach(x=>x.classList.toggle('active',x.getAttribute('onclick')?.includes("'"+tab+"'")))}
 function renderAdmin(){const host=document.getElementById('adminContent');if(!host)return;let html='';
- if(currentAdminTab==='overview'){const revenue=db.orders.reduce((s,o)=>s+o.total,0),pending=db.bookings.filter(b=>b.status==='Oczekuje na potwierdzenie').length;html=`<div class="admin-title"><div><span class="eyebrow">Centrum dowodzenia</span><h3>Dzień dobry.</h3></div><span class="status green">Dane lokalne</span></div><div class="metric-grid"><div class="metric"><span>Rezerwacje</span><strong>${db.bookings.length}</strong></div><div class="metric"><span>Do potwierdzenia</span><strong>${pending}</strong></div><div class="metric"><span>Zamówienia</span><strong>${db.orders.length}</strong></div><div class="metric"><span>Wartość zamówień</span><strong>${money(revenue)}</strong></div></div><div class="notice">To demonstracyjny panel administracyjny. Dane zapisują się w pamięci tej przeglądarki. Nie są synchronizowane z innymi urządzeniami ani prawdziwym systemem hotelowym.</div><div class="admin-form"><h4>Szybkie działania</h4><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-small" onclick="switchAdmin('bookings');adminAddBooking()">Dodaj rezerwację</button><button class="btn btn-light btn-small" onclick="switchAdmin('products');adminProductForm()">Dodaj kosmetyk</button><button class="btn btn-light btn-small" onclick="switchAdmin('orders')">Obsłuż zamówienia</button></div></div><p class="admin-note">Podstawowe zasoby hotelu: ${db.rooms.reduce((s,r)=>s+Number(r.total),0)} pokoi w ${db.rooms.length} kategoriach. Pamiętaj, aby przed uruchomieniem prawdziwej strony uzupełnić cennik, regulaminy i dane kontaktowe.</p>`}
+ if(currentAdminTab==='overview'){
+ const revenue=db.orders.reduce((s,o)=>s+Number(o.total||0),0);
+ const pending=db.bookings.filter(b=>b.status==='Oczekuje na potwierdzenie').length;
+ const unread=(db.conversations||[]).filter(c=>c.unread).length;
+ const roomCount=db.rooms.reduce((s,r)=>s+Number(r.total||0),0);
+ const upcoming=[...db.bookings].filter(b=>b.checkin>=today()&&activeBooking(b)).sort((a,b)=>a.checkin.localeCompare(b.checkin)).slice(0,4);
+ const recent=[...(db.conversations||[])].sort((a,b)=>b.lastAt-a.lastAt).slice(0,3);
+ html=`<div class="admin-title"><div><span class="eyebrow">Twój hotel · centrum dowodzenia</span><h3>Dzień dobry, Właścicielko.</h3></div><span class="status green">Panel gotowy</span></div>
+ <div class="metric-grid">
+  <div class="metric"><span>Wszystkie rezerwacje</span><strong>${db.bookings.length}</strong><small>pobyty zapisane w kalendarzu</small></div>
+  <div class="metric"><span>Oczekują na decyzję</span><strong>${pending}</strong><small>zapytania wymagające potwierdzenia</small></div>
+  <div class="metric"><span>Nowe wiadomości</span><strong>${unread}</strong><small>goście czekający na odpowiedź</small></div>
+  <div class="metric"><span>Pokoje w hotelu</span><strong>${roomCount}</strong><small>${db.rooms.length} kategorii pokoi</small></div>
+ </div>
+ <div class="owner-overview-grid">
+  <section class="admin-form owner-panel"><div class="owner-panel-head"><div><span class="eyebrow">Kalendarz hotelu</span><h4>Najbliższe przyjazdy</h4></div><button class="mini-btn" onclick="switchAdmin('bookings')">Zobacz kalendarz</button></div>
+   ${upcoming.length?upcoming.map(b=>`<div class="owner-list-row"><div class="owner-date-tile"><strong>${new Date(b.checkin+'T12:00:00').toLocaleDateString('pl-PL',{day:'2-digit'})}</strong><span>${new Date(b.checkin+'T12:00:00').toLocaleDateString('pl-PL',{month:'short'})}</span></div><div class="owner-row-copy"><strong>${esc(b.guest)}</strong><small>${esc(roomById(b.roomId)?.name||'Pokój')} · ${esc(b.roomNumber||'numer do przydzielenia')} · ${b.guests} os.</small></div><span class="status">${esc(b.status)}</span></div>`).join(''):'<div class="owner-empty"><strong>Na razie spokojnie.</strong><span>Nie ma zaplanowanych przyjazdów. Nowe rezerwacje pojawią się w tym miejscu.</span></div>'}
+  </section>
+  <section class="admin-form owner-panel"><div class="owner-panel-head"><div><span class="eyebrow">Relacje z gośćmi</span><h4>Ostatnie wiadomości</h4></div><button class="mini-btn" onclick="switchAdmin('inbox')">Otwórz skrzynkę</button></div>
+   ${recent.length?recent.map(c=>`<button class="owner-message-row" onclick="openConversation('${c.id}')"><span class="owner-avatar">${esc(c.name.split(' ').map(v=>v[0]).slice(0,2).join(''))}</span><span class="owner-row-copy"><strong>${esc(c.name)}</strong><small>${esc(c.messages.at(-1)?.text||'Nowa rozmowa')}</small></span>${c.unread?'<i class="owner-unread"></i>':''}</button>`).join(''):'<div class="owner-empty">Skrzynka jest pusta.</div>'}
+  </section>
+ </div>
+ <section class="admin-form owner-quick-actions"><div><span class="eyebrow">Zarządzaj na bieżąco</span><h4>Szybkie działania</h4><p>Najważniejsze sprawy w Twoim hotelu masz pod ręką.</p></div><div class="owner-actions"><button class="btn btn-small" onclick="switchAdmin('bookings');adminAddBooking()">+ Dodaj rezerwację</button><button class="btn btn-light btn-small" onclick="switchAdmin('inbox')">Przejdź do wiadomości</button><button class="btn btn-light btn-small" onclick="switchAdmin('products');adminProductForm()">+ Dodaj kosmetyk</button><button class="btn btn-light btn-small" onclick="switchAdmin('staff')">Zarządzaj zespołem</button></div></section>
+ <div class="notice owner-data-note"><strong>Tryb właścicielki · wersja demonstracyjna.</strong> Możesz prowadzić hotel, odpowiadać gościom i zarządzać danymi. Zapisy są na razie przechowywane w pamięci tej przeglądarki, a nie synchronizowane między urządzeniami.</div>
+ <p class="admin-note">Wartość zamówień zapisanych w butiku: <strong>${money(revenue)}</strong>. Ceny i przykładowe dane hotelowe możesz edytować w odpowiednich sekcjach.</p>`
+ }
  if(currentAdminTab==='inbox'){processScheduledReplies();html=renderInboxHtml()}
  if(currentAdminTab==='bookings'){html=`<div class="admin-title"><div><span class="eyebrow">Kalendarz pobytów</span><h3>Rezerwacje</h3></div><button class="btn btn-small" onclick="adminAddBooking()">+ Dodaj pobyt</button></div><p class="admin-note">Wpisz datę przyjazdu i wymeldowania. System automatycznie sprawdza dostępność, przydziela numer pokoju i dopisuje standardowe usługi do rezerwacji. Rezerwację możesz usunąć lub oznaczyć jako wymeldowaną.</p><div class="calendar-tools"><label class="eyebrow">Pokaż od</label><input type="date" id="bookingFilterDate" value="${today()}" onchange="filterAdminBookings()"><button class="mini-btn" onclick="document.getElementById('bookingFilterDate').value='';filterAdminBookings()">Wszystkie</button></div><div class="calendar-list" id="adminBookingList">${bookingRows()}</div>`}
  if(currentAdminTab==='rooms'){html=`<div class="admin-title"><div><span class="eyebrow">Zakwaterowanie</span><h3>Pokoje i cennik</h3></div></div><p class="admin-note">Ceny i liczby pokoi są przykładowe. Zmień je na własne przed użyciem strony.</p><div class="admin-table-wrap"><table class="admin-table"><thead><tr><th>Kategoria</th><th>Metraż</th><th>Pojemność</th><th>Liczba pokoi</th><th>Cena / noc</th><th></th></tr></thead><tbody>${db.rooms.map(r=>`<tr><td><strong>${esc(r.name)}</strong></td><td>${esc(r.size)}</td><td>${r.capacity}</td><td>${r.total}</td><td>${money(r.price)}</td><td><button class="mini-btn" onclick="editRoom('${r.id}')">Edytuj</button></td></tr>`).join('')}</tbody></table></div>`}
@@ -150,6 +261,72 @@ const qIn=document.getElementById('quickIn'),qOut=document.getElementById('quick
 document.getElementById('quickBooking').onsubmit=e=>{e.preventDefault();if(nights(qIn.value,qOut.value)<1){toast('Wybierz prawidłowe daty pobytu.');return}openBooking(document.getElementById('quickRoom').value,{checkin:qIn.value,checkout:qOut.value})};
 document.getElementById('navBookBtn').onclick=()=>openBooking('classic');document.getElementById('cartBtn').onclick=openCart;document.getElementById('accountBtn').onclick=openAccount;document.getElementById('adminBtn').onclick=()=>openAdmin();document.getElementById('adminFooter').onclick=e=>{e.preventDefault();openAdmin()};document.getElementById('reviewHotelBtn').onclick=openHotelReview;document.getElementById('newsletterBtn').onclick=openNewsletter;document.getElementById('contactForm').onsubmit=e=>{e.preventDefault();toast('Dziękujemy za wiadomość. Formularz jest demonstracyjny.');e.target.reset()};document.getElementById('menuToggle').onclick=()=>document.getElementById('navLinks').classList.toggle('open');document.querySelectorAll('#navLinks a').forEach(a=>a.onclick=()=>document.getElementById('navLinks').classList.remove('open'));
 seedInbox();processScheduledReplies();setInterval(()=>{const before=(db.scheduledReplies||[]).length;processScheduledReplies();if(currentAdminTab==='inbox'&&document.getElementById('adminContent')&&before!==(db.scheduledReplies||[]).length)renderAdmin()},30000);renderRooms();renderProducts();renderFaq();renderHotelReviews();updateCartCount();
+
+/* Owner is the primary experience; the guest-facing hotel site remains available as a preview. */
+(function(){
+ const ownerItems=[
+  ['overview','Pulpit właścicielki'],
+  ['inbox','Wiadomości gości'],
+  ['bookings','Rezerwacje'],
+  ['rooms','Pokoje i apartamenty'],
+  ['products','Kolekcja Beauté'],
+  ['orders','Zamówienia butiku'],
+  ['reviews','Opinie gości'],
+  ['staff','Personel'],
+  ['services','SPA i usługi'],
+  ['settings','Ustawienia']
+ ];
+ function buildOwnerApp(){
+  if(document.getElementById('ownerApp')) return;
+  const root=document.createElement('div');
+  root.id='ownerApp';
+  root.innerHTML=[
+   '<header class="owner-topbar">',
+    '<div class="owner-brand"><div class="owner-monogram">MC</div><div><strong>MIAOU CHÉRIE</strong><small>Hôtel & Beauté · Paris · panel właścicielki</small></div></div>',
+    '<div class="owner-top-actions"><div class="owner-current-date"><strong>Twoja strefa zarządzania</strong><span id="ownerToday"></span></div><button class="owner-preview" type="button" onclick="previewGuestSite()">Podgląd strony dla gości ↗</button></div>',
+   '</header>',
+   '<div class="owner-layout">',
+    '<aside class="admin-sidebar owner-sidebar"><div class="eyebrow">Zarządzanie hotelem</div><nav>',
+     ownerItems.map(([id,label])=>'<button class="admin-tab '+(id==='overview'?'active':'')+'" onclick="switchAdmin(\\''+id+'\\')">'+label+' <span>›</span></button>').join(''),
+    '</nav><div class="owner-sidebar-bottom"><strong>Hôtel Miaou Chérie</strong>7. dzielnica · Paryż<br>Twoje miejsce, Twój hotel.</div></aside>',
+    '<main class="owner-main"><div class="owner-page-heading"><div><div class="eyebrow">Strefa właścicielki</div><h1>Witaj w swoim hotelu.</h1><p>Recepcja, goście, zespół i butik — wszystko pod Twoją opieką.</p></div><div class="owner-heading-note">HÔTEL · SPA · BEAUTÉ<br>PARIS, FRANCE</div></div><section class="admin-content" id="adminContent"></section></main>',
+   '</div>',
+  ].join('');
+  document.body.insertBefore(root,document.body.firstChild);
+  const returnBtn=document.createElement('button');
+  returnBtn.id='ownerReturn';
+  returnBtn.className='owner-return';
+  returnBtn.type='button';
+  returnBtn.textContent='← Wróć do panelu właścicielki';
+  returnBtn.onclick=function(){openAdmin('overview')};
+  document.body.appendChild(returnBtn);
+  const today=document.getElementById('ownerToday');
+  if(today) today.textContent=new Date().toLocaleDateString('pl-PL',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+ }
+ window.previewGuestSite=function(){
+  const root=document.getElementById('ownerApp');
+  document.body.classList.remove('owner-mode');
+  if(root)root.hidden=true;
+  const btn=document.getElementById('ownerReturn');
+  if(btn)btn.style.display='block';
+  window.scrollTo(0,0);
+ };
+ window.openAdmin=function(tab){
+  buildOwnerApp();
+  document.body.classList.add('owner-mode');
+  const root=document.getElementById('ownerApp');
+  if(root)root.hidden=false;
+  const btn=document.getElementById('ownerReturn');
+  if(btn)btn.style.display='none';
+  currentAdminTab=tab||'overview';
+  renderAdmin();
+  document.querySelectorAll('#ownerApp .admin-tab').forEach(el=>{
+   el.classList.toggle('active',el.getAttribute('onclick')&&el.getAttribute('onclick').includes("'"+currentAdminTab+"'"));
+  });
+ };
+})();
+
+openAdmin('overview');
 </script>
 </body>
 </html>
